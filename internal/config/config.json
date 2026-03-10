@@ -1,0 +1,7 @@
+{
+    "logger": {
+        "log_level": "info",
+        "log_path": "./internal/logs/app.log",
+        "log_type": "file"
+    }
+}
